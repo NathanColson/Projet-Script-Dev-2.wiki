@@ -1,4 +1,4 @@
-# Documentation du project
+# Documentation du projet 
 
 ## Fonctionnalités
 
@@ -54,14 +54,6 @@ Pour rendre ce projet encore plus complet et répondre à des besoins avancés, 
 4. **Interface graphique (GUI)** :
    - Intégrer une interface utilisateur visuelle pour permettre une gestion simplifiée des fichiers sans passer par la ligne de commande.
 
-5. **Gestion des utilisateurs** :
-   - Ajouter un système d’authentification pour sécuriser les fichiers et permettre des droits d’accès spécifiques (lecture/écriture).
-
-6. **Archivage automatique** :
-   - Mettre en place un archivage des anciens fichiers récapitulatifs avec des dates de création pour garder un historique des données.
-
-7. **Notification des changements** :
-   - Envoyer des notifications (par e-mail ou autre) lorsqu’un produit est ajouté, modifié ou supprimé dans un fichier CSV.
 
 ### Bénéfices clés
 
@@ -83,8 +75,12 @@ Pour rendre ce projet encore plus complet et répondre à des besoins avancés, 
 - **Approche pas à pas** :
   J’ai constaté que ChatGPT est plus efficace lorsqu’il travaille sur des tâches fractionnées. Plutôt que de donner toutes les consignes à la fois, j’ai divisé le projet en plusieurs étapes claires.
 
+  **Exemple** : Pour créer la fonctionnalité d’ajout de produits, j’ai d’abord demandé une structure basique du fichier CSV, puis j’ai itéré pour inclure la validation des données et le formatage conforme à PEP8.
+
 - **Roadmap initiale** :
   La première étape a été de demander une roadmap à ChatGPT en lui fournissant toutes les consignes du projet. Cela m’a permis de structurer mon travail efficacement.
+
+  **Exemple** : En partageant toutes les fonctionnalités souhaitées (création, fusion, recherche), ChatGPT a proposé un ordre logique pour les développer, en mettant en avant les dépendances entre les modules.
 
 - **Création de la structure** :
   J’ai demandé à ChatGPT de générer une base de code initiale. À partir de cette structure, j’ai ajouté progressivement des fonctionnalités tout en vérifiant leur fonctionnement après chaque ajout.
@@ -92,11 +88,17 @@ Pour rendre ce projet encore plus complet et répondre à des besoins avancés, 
 - **Gestion des problèmes** :
   Lors du développement de la fonctionnalité de recherche, j’ai rencontré des difficultés. Après plusieurs tentatives infructueuses, j’ai demandé à ChatGPT d’expliquer son code ligne par ligne. Cela m’a permis de réécrire cette partie selon mes besoins. Ensuite, je lui ai confié la mise en conformité PEP8 et la correction des bugs.
 
+  **Exemple** : Malgré mes explications, la recherche par plusieurs critères ne fonctionnait pas comme prévu. J’ai donc demandé une analyse détaillée du code et utilisé cette base pour effectuer les ajustements nécessaires.
+
 - **Documentation** :
   La génération du guide utilisateur (README) a été un succès. ChatGPT a fourni des explications claires et précises que j’ai ajustées selon mes préférences.
 
+  **Exemple** : En expliquant le fonctionnement des arguments en ligne de commande, l’outil a rédigé une section très complète, que j’ai simplement reformulée pour correspondre à mon style.
+
 - **Tests unitaires** :
   En lui donnant les spécifications de ce que je voulais tester, j’ai pu obtenir une base fonctionnelle pour les tests unitaires, adaptée à mes besoins.
+
+  **Exemple** : ChatGPT a proposé une structure de test pour vérifier les cas limites (ex. ajout de produits avec des champs vides ou non valides), ce qui a grandement facilité la validation du code.
 
 ### Recommandations pour l’utilisation des IA
 
@@ -104,6 +106,7 @@ Pour rendre ce projet encore plus complet et répondre à des besoins avancés, 
 - Décomposer les tâches en petites unités avant de solliciter l’IA.
 - Redémarrer une discussion lorsque l’IA s’éloigne des attentes.
 - Vérifier et comprendre les résultats fournis par l’IA.
+- Utiliser l’IA comme un assistant pour clarifier les concepts et résoudre les problèmes complexes, mais toujours valider les solutions fournies.
 
 ---
 
